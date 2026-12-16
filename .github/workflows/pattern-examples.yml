@@ -9,7 +9,7 @@ on:
       - 'README.md'
   push:
     branches:
-      - main
+      - Conway
     paths:
       - '.github/workflows/pattern-examples.yml'
       - 'pattern-language/**'
